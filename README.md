@@ -145,4 +145,4 @@ All testing was performed against the intentionally vulnerable lab application a
 
 ---
 
-*This repository documents my practical cybersecurity learning, testing methodology, findings, and technical progress.*
+
